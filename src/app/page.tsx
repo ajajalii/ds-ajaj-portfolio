@@ -75,6 +75,7 @@ export default function Page() {
               delay={BLUR_FADE_DELAY * 6 + id * 0.05}
             >
               
+            
               <ResumeCard
                 key={work.company}
                 logoUrl={work.logoUrl}
