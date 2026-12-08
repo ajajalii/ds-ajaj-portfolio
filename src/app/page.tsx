@@ -88,7 +88,6 @@ export default function Page() {
             </BlurFade>
           ))}
         </div>
-        
       </section>
       <section id="education">
         <div className="flex min-h-0 flex-col gap-y-3">
