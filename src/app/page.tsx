@@ -112,6 +112,7 @@ export default function Page() {
           ))}
         </div>
       </section>
+      
       <section id="projects">
         <div className="space-y-12 w-full py-12">
           <BlurFade delay={BLUR_FADE_DELAY * 11}>
