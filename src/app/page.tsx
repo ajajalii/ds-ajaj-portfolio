@@ -109,6 +109,7 @@ export default function Page() {
                 period={`${education.start} - ${education.end}`}
               />
             </BlurFade>
+            
           ))}
         </div>
       </section>
